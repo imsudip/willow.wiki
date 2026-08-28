@@ -8,8 +8,7 @@ Welcome to the **Willow** wiki! Willow is a voice-first journaling PWA that
 transcribes your rambles, cleans them up, and stores them as journal entries —
 running entirely on free tiers (Vercel + Neon + Cloudflare R2 + GitHub Actions).
 
-This wiki mirrors the [repo docs](https://github.com/imsudip/willow/tree/main/docs)
-as standalone pages.
+This wiki mirrors the [repo docs](https://github.com/imsudip/willow/tree/main/docs) as standalone pages.
 
 ## Getting around
 
@@ -29,5 +28,5 @@ npm run dev                  # API on :8777
 npm run dev:web              # web on :5173
 ```
 
-See the [README](https://github.com/imsudip/willow#readme) for the full
-overview, screenshots, and troubleshooting.
+See the [README](https://github.com/imsudip/willow#readme) for the full overview, screenshots, and
+troubleshooting.
